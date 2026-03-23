@@ -42,10 +42,10 @@ npm install
 ### 2. Configure Environment Variables
 Create a `.env` file based on `.env.example`:
 ```bash
-PORT=5000
-DATABASE_URL=postgres://your_user:your_password@localhost:5432/iot_telemetry
+PORT=your_port_number
+DATABASE_URL=your_postgres_connection_string
 JWT_SECRET=your_jwt_secret
-MQTT_BROKER_URL=mqtt://localhost:1883
+MQTT_BROKER_URL=your_mqtt_broker_url
 ```
 
 ### 3. Database Setup (Migrations)
